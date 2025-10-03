@@ -1,0 +1,7 @@
+.venv
+.dockerignore
+.git
+/backup
+**/.env
+**/get-videos.ps1
+.github
